@@ -11,10 +11,11 @@ def main() -> None:
 	sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 	addr = (config["general"]["server_addr"], config["general"]["server_port"])
 	delay = config["general"]["tick_delay"] / 1000
+	cap = Capturer("SysDVR-Client")
 
 	print("connected to server")
 	while True:
-		frame = capture_frame()
+		frame = capture_frame(cap)
 		analogs = [
 			32768 - map_value(get_progress(frame, config["coords"]["steer"])),
 			map_value(get_progress(frame, config["coords"]["brakes"])),

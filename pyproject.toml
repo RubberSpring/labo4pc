@@ -9,8 +9,7 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "numpy>=2.6.0",
-    "pillow>=13.0.0",
-    "pyautogui>=0.9.54"
+    "wgcapture>=0.2.0",
 ]
 
 [project.scripts]

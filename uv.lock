@@ -10,6 +10,7 @@ dependencies = [
     { name = "numpy" },
     { name = "pillow" },
     { name = "pyautogui" },
+    { name = "wgcapture" },
 ]
 
 [package.metadata]
@@ -17,6 +18,7 @@ requires-dist = [
     { name = "numpy", specifier = ">=2.6.0" },
     { name = "pillow", specifier = ">=13.0.0" },
     { name = "pyautogui", specifier = ">=0.9.54" },
+    { name = "wgcapture", specifier = ">=0.2.0" },
 ]
 
 [[package]]
@@ -286,4 +288,16 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/2a/92/66c9c0b0dab944a9c15225e378abc553c8f44a14b457d930ed52d131c5e4/rubicon_objc-0.6.0.tar.gz", hash = "sha256:431dca8a20eaf7d0a8fb553b1f5f16db7afbe8839d6843f16253ea2a5151f264", size = 200216, upload-time = "2026-11-16T07:43:55.469Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/24/4c/2874df767ccfc7eadfe424d332aa5a2b0fc18ff0d153eed2f6e264c77c16/rubicon_objc-0.6.0-py3-none-any.whl", hash = "sha256:0b6f34a3c057ba508644a38c397b5307080f9d9cf516dad6d875e4f44c930422", size = 64366, upload-time = "2026-11-16T07:43:53.649Z" },
+]
+
+[[package]]
+name = "wgcapture"
+version = "0.2.0"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "numpy" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/ae/64/d7678ec6a6b64f208f3ac3bb12006b32a5502dcce1705e478a10a6220158/wgcapture-0.2.0.tar.gz", hash = "sha256:cf7e5c47e48a0a0c4b3e3fbc0421c96d5e492e674b7d8328c32b4518dbc585d2", size = 100202, upload-time = "2026-12-03T03:00:43.758Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/5d/09/8f433688b74fbb0227ad30876946a1a22d450f7727141f0a6781653d9d89/wgcapture-0.2.0-py3-none-win_amd64.whl", hash = "sha256:0442bf021dcc8544a186e8e6310c8d830ef953a92ebda63d5c6927846f500d83", size = 95777, upload-time = "2026-12-03T03:00:42.59Z" },
 ]

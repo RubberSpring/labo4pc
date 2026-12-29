@@ -1,15 +1,15 @@
-import pyautogui
 import numpy as np
 import struct
 from typing import Any
+from wgcapture import Capturer
 
 
 def map_value(value: int) -> int:
     return int(value * 32768 / 255)
 
 
-def capture_frame() -> np.typing.NDArray[Any]:
-    return np.asarray(pyautogui.screenshot())
+def capture_frame(capturer: Capturer) -> np.typing.NDArray[Any]:
+    return capturer.grab()
 
 
 def is_on(frame: np.typing.NDArray[Any], config_key: list[int]) -> bool:
