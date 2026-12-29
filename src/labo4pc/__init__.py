@@ -5,12 +5,16 @@ import pyvjoystick.vjoy as vjoy
 
 
 def main() -> None:
+    print("labo4pc version 0.1.0")
     with open("config.toml", "rb") as f:
         config = tomllib.load(f)
+    print("loaded config")
 
     delay = config["general"]["tick_delay"] / 1000
     cap = Capturer("SysDVR-Client")
+    print("started window capture")
     con = vjoy.VJoyDevice(1)
+    print("vJoy device started")
 
     print("tracker connected")
     while True:
