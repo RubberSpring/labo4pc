@@ -1,0 +1,36 @@
+# configs for labo4pc
+
+# general settings
+[general]
+tick_delay = 50 # delay in miliseconds between ticks
+
+# pixel positions, you usually don`t need to change these
+# these are mine calibrations, these should work if you use a 1920x1080 monitor
+[coords]
+
+steer = [493, 757, 193]
+
+brakes = [794, 1060, 321]
+
+thurst = [1196, 1462, 193]
+
+[coords.levers]
+left.angle = [493, 757, 321]
+left.knob.fwd = [524, 693]
+left.knob.bck = [537, 891]
+
+right.angle = [493, 757, 585]
+right.knob.fwd = [718, 678]
+right.knob.bck = [704, 877]
+
+[coords.plane]
+left = [1196, 1462, 718]
+right = [1196, 1462, 872]
+up = [1196, 1462, 321]
+down = [1196, 1462, 585]
+
+trigger = [1095, 864]
+
+[coords.key]
+primary = [928, 656]
+secondary = [1094, 668]

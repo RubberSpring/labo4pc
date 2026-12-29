@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.13"
 dependencies = [
     "numpy>=2.6.0",
+    "pyvjoystick>=1.2.0",
     "wgcapture>=0.2.0",
 ]
 

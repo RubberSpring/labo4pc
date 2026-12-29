@@ -1,5 +1,4 @@
 import numpy as np
-import struct
 from typing import Any
 from wgcapture import Capturer
 
@@ -34,14 +33,3 @@ def get_progress(frame: np.typing.NDArray[Any], config_key: list[int]) -> int:
     filled = indices[0] if indices.size else width
 
     return (filled * 255 + width // 2) // width
-
-
-def pack(analogs: list[int], digitals: list[bool]) -> bytes:
-    assert len(analogs) == 9
-    assert len(digitals) == 7
-
-    packed_ints = struct.pack("<9H", *analogs)
-
-    flags = sum(bool(v) << i for i, v in enumerate(digitals))
-
-    return packed_ints + bytes([flags])
