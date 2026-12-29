@@ -7,7 +7,11 @@ authors = [
     { name = "RubberSpring", email = "143825964+rafablog77@users.noreply.github.com" }
 ]
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "numpy>=2.6.0",
+    "pillow>=13.0.0",
+    "pyautogui>=0.9.54"
+]
 
 [project.scripts]
 labo4pc = "labo4pc:main"
